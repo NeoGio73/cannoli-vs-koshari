@@ -64,8 +64,9 @@ On a phone or tablet, the game shows a stick and buttons on the screen.
 
 ## How it is built
 
-Everything is in `index.html`, with no build step. The models, textures, music and sound effects
-are all made in code, so there are no asset files. three.js (r170) loads from jsDelivr and the
+The game is in `index.html`, with no build step. The models and textures are all made in code.
+The music and most hits are recordings in `audio/`, loaded only when a screen needs them. If they
+can't be loaded, the game plays its own generated tunes and hits instead. three.js (r170) loads from jsDelivr and the
 fonts (Rakkas and Cairo) from Google Fonts, so the game needs an internet connection and a browser
 with WebGL 2. It lowers its own picture quality on slower computers.
 
@@ -75,6 +76,10 @@ To run it locally, serve the folder with any web server, for example `python3 -m
 
 A companion to [Ube Uprising](https://neogio73.github.io/ube-uprising/), built on the same engine.
 Both were inspired by [Yum Cha Rumble](https://arcade.goldy.xyz/games/yum-cha-rumble/), a dim sum
-fighting game on Goldy Arcade. The characters, arenas, code and sound here are original.
+fighting game on Goldy Arcade. The characters, arenas and code here are original.
 
-MIT License. See [LICENSE](LICENSE).
+Music by Piccola Orchestra Popolare Cantodinizio with Lavinia Mancusi, Kevin MacLeod, Nerevarin and
+the US Air Force Strings, plus four Victor records from 1916 to 1919. Track names, licenses and links
+are in [audio/CREDITS.md](audio/CREDITS.md).
+
+The code is under the MIT License. See [LICENSE](LICENSE). The recordings in `audio/` keep their own licenses.
